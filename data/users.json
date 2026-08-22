@@ -1,0 +1,22 @@
+[
+    {
+        "name": "mohamed",
+        "email": "mohamed123@gmail.com",
+        "password": "$2y$10$FjXnRuUUsw9sDyFU6GM2suSIg4Am3kq6joQiALwL9S3PZVbg1IZDu"
+    },
+    {
+        "name": "ahmed",
+        "email": "ahmed123@gmail.com",
+        "password": "$2y$10$kR.uiu\/prqlqJ\/zAfK4ntegR7425.NLO1JLpQWo9Z6SQWS0eRi5YK"
+    },
+    {
+        "name": "nasser",
+        "email": "nasser123@gmail.com",
+        "password": "$2y$10$F1YnnWBf3perRmkZ0CJh0OqfOtwg8wewE0.h.t9w\/j02YLBuJXbuW"
+    },
+    {
+        "name": "bata",
+        "email": "bata123@gmail.com",
+        "password": "$2y$10$MYSSd16hYhuuhJr6pE2cYOBuO68PrAUqXmhuvOfHdsK86i2dLliva"
+    }
+]
